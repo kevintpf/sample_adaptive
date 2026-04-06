@@ -1,0 +1,6 @@
+schema: ./lib/app/data/data_sources/schema.graphql
+documents: '**/*.graphql'
+extensions:
+  endpoints:
+    Dev:
+      url: # Add the Server URL here

@@ -1,0 +1,11 @@
+import 'package:sample_app/app/app.dart';
+//import 'package:sample_app/app/configurations/firebase/firebase_options_staging.dart';
+import 'package:sample_app/bootstrap.dart';
+import 'package:sentry_flutter/sentry_flutter.dart';
+
+Future<void> main() async {
+  await bootstrap(() async {
+    await const StagingServiceLocator().setup();
+    return SentryWidget(child: const App());
+  });
+}

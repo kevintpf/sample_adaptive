@@ -1,0 +1,78 @@
+name: sample_app
+description: Test app built with mason
+version: 0.0.1+1
+publish_to: none
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+  flutter: ">=3.38.10 <4.0.0"
+
+dependencies:
+  async: ^2.13.1
+  bloc: ^9.0.0
+  cupertino_icons: ^1.0.8
+  dio: ^5.9.2
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  flutter_secure_storage: ^10.0.0
+  flutter_svg: ^2.2.4
+  freezed_annotation: ^3.1.0
+  gap: ^3.0.1
+  get_it: ^9.2.1
+  go_router: ^17.1.0
+  graphql: ^5.2.3
+  json_annotation: ^4.9.0
+  logging: ^1.3.0
+  lottie: ^3.3.2
+  meta: ^1.16.0
+  package_info_plus: ^9.0.1
+  retrofit: ^4.9.2
+  secure_local_storage:
+    git:
+      url: git@bitbucket.org:tpf-sydney/mpf_packages_flutter.git
+      path: packages/secure_local_storage
+      ref: secure_local_storage-v0.1.0
+  sentry_dio: ^9.15.0
+  sentry_flutter: ^9.15.0
+  sentry_logging: ^9.15.0
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  bloc_test: ^10.0.0
+  build_runner: ^2.5.4
+  flutter_gen_runner: ^5.10.0
+  flutter_test:
+    sdk: flutter
+  freezed: ^3.2.3
+  graphql_codegen: ^3.0.1
+  json_serializable: ^6.9.5
+  mockito: ^5.6.4
+  mpf_analysis_options:
+    git:
+      url: git@bitbucket.org:tpf-sydney/mpf_packages_flutter.git
+      path: packages/mpf_analysis_options
+      ref: mpf_analysis_options-v1.1.1
+  retrofit_generator: ^10.2.3
+  sentry_dart_plugin: ^3.2.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/animations/
+    # - assets/images/ # Commented out to allow app to load. If you need image assets, create the images folder
+
+sentry:
+  # TODO(init): Change this if the Sentry project name is different from the project name
+  project: sample_app
+  # TODO(init): Change this org if the project will be hosted in the client's Sentry account
+  org: miroma-project-factory
+  ignore_missing: true
+
+flutter_gen:
+  output: lib/assets_gen/
+  line_length: 1000
+  integrations:
+    flutter_svg: false
+    rive: false
+    lottie: false

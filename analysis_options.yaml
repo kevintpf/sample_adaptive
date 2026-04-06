@@ -1,0 +1,10 @@
+include: package:mpf_analysis_options/analysis_options.yaml
+analyzer:
+  errors:
+    # Needed for freezed with json_serializable: https://github.com/rrousselGit/freezed/issues/488
+    invalid_annotation_target: ignore
+  exclude:
+    - build/**
+    - "**/*.graphql.dart"
+formatter:
+  page_width: 90

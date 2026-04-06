@@ -1,0 +1,9 @@
+targets:
+  $default:
+    builders:
+      graphql_codegen:
+        options:
+          namingSeparator: ""
+          generatedFileHeader: "// ignore_for_file: unnecessary_raw_strings, unnecessary_parenthesis, avoid_equals_and_hash_code_on_mutable_classes, one_member_abstracts, annotate_overrides, prefer_final_fields, always_declare_return_types, type_annotate_public_apis, camel_case_types, constant_identifier_names, non_constant_identifier_names, depend_on_referenced_packages, no_leading_underscores_for_local_identifiers, avoid_redundant_argument_values, unnecessary_await_in_return, unnecessary_this, prefer_const_constructors, use_super_parameters, always_put_required_named_parameters_first, prefer_if_elements_to_conditional_expressions\n\n"
+          clients:
+            - graphql
